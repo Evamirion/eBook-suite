@@ -1,0 +1,14 @@
+{
+  "ko_rule": "D:/Manga - Novel/eNovel Suite/WordData/rule_name_ko.txt",
+  "zh_rule": "D:/Manga - Novel/eNovel Suite/WordData/rule_name_zh.txt",
+  "ja_rule": "D:/Manga - Novel/eNovel Suite/WordData/rule_name_ja.txt",
+  "pa_file": "D:/Manga - Novel/eNovel Suite/WordData/ChinesePhienAmWords.txt",
+  "ignore_file": "D:/Manga - Novel/eNovel Suite/WordData/ignore_words.txt",
+  "existing_file": "D:/Manga - Novel/eNovel Suite/WordData/Names.txt",
+  "vietphrase_file": "D:/Manga - Novel/eNovel Suite/WordData/Vietphrase.txt",
+  "cpu_workers": "4",
+  "md_font_size": "13",
+  "trans_delay": "2.5",
+  "trans_batch_size": "25",
+  "extra_names_file": ""
+}

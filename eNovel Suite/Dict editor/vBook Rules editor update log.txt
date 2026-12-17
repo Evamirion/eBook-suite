@@ -1,0 +1,21 @@
+###################################
+# Cập nhật app vBook Rules editor #
+###################################
+#17.12.2026 v.16#
+- cập nhật các lỗi quy tắc:
+-- không đủ cặp dấu <> hoặc {} hoặc ()
+Ví dụ:
+("|“|')?<<hv|vp:2>("|'|”)?家修士
+("|“|')?<hv|vp:2>>("|'|”)?家修士
+("|“|')?<hv|vp:2>("|'|”)?家修士<
+("|“|')?<hv|vp:2>("|'|”)?家修士<
+-- trong cụm quy tắc không có ít nhất 1 từ cố định tức là không nằm trong cặp ()
+Ví Dụ
+đúng: ("|“|')?<hv|vp:2>("|'|”)?家修士
+sai: ("|“|')?<hv|vp:2>("|'|”)?
+- cập nhật cảnh báo quy tắc có thể hoạt động không đúng mục đích:
+-- các cụm neo <ne>, <vp>... không đi kèm khóa giới hạn ký tự
+ví dụ: ("|“|')?<hv>("|'|”)?字
+-- các quy tắc chỉ có 1 từ cố định
+ví dụ: <n:1-2>丈
+- hiện nút "sử dụng" hoặc khi double click vào dòng regex thì áp dụng nhanh quy tắc đó vào ô tìm kiếm
