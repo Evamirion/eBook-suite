@@ -1,0 +1,11 @@
+{
+  "download_dir": "D:\\Manga - Novel\\E-Grabber\\downloads",
+  "default_delay_ms": 500,
+  "theme": "dark",
+  "language": "vi",
+  "max_retries": 3,
+  "timeout_seconds": 30,
+  "translate_enabled": true,
+  "translate_target": "vi",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
