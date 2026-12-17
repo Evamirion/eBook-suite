@@ -1,0 +1,26 @@
+# Thu vien dung chung cho bo 4 ung dung eNovel
+# 1. Novel Translator
+numpy
+MNN
+ebooklib>=0.18
+beautifulsoup4>=4.12.3
+ctranslate2
+sentencepiece
+transformers
+huggingface_hub
+onnxruntime
+optimum
+
+# 2. Rule Name Extract
+customtkinter>=5.2.2
+charset-normalizer>=3.3.2
+requests>=2.31.0
+spacy>=3.7.0
+ginza>=5.2.0
+ja-ginza>=5.2.0
+
+# 3. Dict Editor
+PySide6
+
+# Tuy chon GGUF (Hunyuan MT) - duoc hoi khi chay install.bat:
+# pip install llama-cpp-python --only-binary=llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu

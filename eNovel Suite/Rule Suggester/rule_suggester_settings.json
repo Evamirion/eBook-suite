@@ -1,0 +1,9 @@
+{
+  "phien_am": "D:\\Manga - Novel\\eNovel Suite\\WordData\\ChinesePhienAmWords.txt",
+  "stopwords": "D:\\Manga - Novel\\eNovel Suite\\WordData\\rule_stopwords.txt",
+  "rule_zh": "D:\\Manga - Novel\\eNovel Suite\\WordData\\rule_name_zh.txt",
+  "rule_ja": "D:\\Manga - Novel\\eNovel Suite\\WordData\\rule_name_ja.txt",
+  "rule_ko": "D:\\Manga - Novel\\eNovel Suite\\WordData\\rule_name_ko.txt",
+  "theme": "dark",
+  "font_size": 12
+}
