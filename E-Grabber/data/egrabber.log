@@ -1,0 +1,102 @@
+Traceback (most recent call last):
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 2185, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 207, in <lambda>
+    w.bind("<Button-1>", lambda e, eid=entry.id: self._on_select_entry(eid))
+                                                 ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 296, in _on_select_entry
+    self.big_cover.configure(image=ctk.CTkImage(img, size=BIG), text="")
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 240, in configure
+    self._label.configure(text=self._text)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1896, in configure
+    return self._configure('configure', cnf, kw)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1880, in _configure
+    self.tk.call(_flatten((self._w, cmd)) + self._options(cnf))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: image "pyimage7" does not exist
+Traceback (most recent call last):
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 2185, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 207, in <lambda>
+    w.bind("<Button-1>", lambda e, eid=entry.id: self._on_select_entry(eid))
+                                                 ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 296, in _on_select_entry
+    self.big_cover.configure(image=ctk.CTkImage(img, size=BIG), text="")
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 240, in configure
+    self._label.configure(text=self._text)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1896, in configure
+    return self._configure('configure', cnf, kw)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1880, in _configure
+    self.tk.call(_flatten((self._w, cmd)) + self._options(cnf))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: image "pyimage7" does not exist
+Traceback (most recent call last):
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 2185, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 207, in <lambda>
+    w.bind("<Button-1>", lambda e, eid=entry.id: self._on_select_entry(eid))
+                                                 ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 296, in _on_select_entry
+    self.big_cover.configure(image=ctk.CTkImage(img, size=BIG), text="")
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 240, in configure
+    self._label.configure(text=self._text)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1896, in configure
+    return self._configure('configure', cnf, kw)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1880, in _configure
+    self.tk.call(_flatten((self._w, cmd)) + self._options(cnf))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: image "pyimage7" does not exist
+Traceback (most recent call last):
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 2185, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 207, in <lambda>
+    w.bind("<Button-1>", lambda e, eid=entry.id: self._on_select_entry(eid))
+                                                 ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 296, in _on_select_entry
+    self.big_cover.configure(image=ctk.CTkImage(img, size=BIG), text="")
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 240, in configure
+    self._label.configure(text=self._text)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1896, in configure
+    return self._configure('configure', cnf, kw)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1880, in _configure
+    self.tk.call(_flatten((self._w, cmd)) + self._options(cnf))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: image "pyimage7" does not exist
+Traceback (most recent call last):
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 2185, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 207, in <lambda>
+    w.bind("<Button-1>", lambda e, eid=entry.id: self._on_select_entry(eid))
+                                                 ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\Manga - Novel\E-Grabber\app\gui\library_tab.py", line 296, in _on_select_entry
+    self.big_cover.configure(image=ctk.CTkImage(img, size=BIG), text="")
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Manga - Novel\E-Grabber\venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 240, in configure
+    self._label.configure(text=self._text)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1896, in configure
+    return self._configure('configure', cnf, kw)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VhDang\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1880, in _configure
+    self.tk.call(_flatten((self._w, cmd)) + self._options(cnf))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: image "pyimage3" does not exist
+D:\Manga - Novel\E-Grabber\app\extensions\alicesw.py:484: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  
