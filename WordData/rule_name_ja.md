@@ -1,0 +1,223 @@
+# Quy tắc trích xuất tiếng Nhật:
+# <ne>       = Tên người
+# <location> = Địa danh
+# <skill>    = Kỹ năng
+# <item>     = Vật phẩm
+# <sect>     = Môn phái
+
+# ==========================================
+# 1. TÊN NGƯỜI (<ne>) - XƯNG HÔ & CHỨC DANH
+# ==========================================
+<ne>さん={0}-san
+<ne>様={0}-sama
+<ne>さま={0}-sama
+<ne>ちゃん={0}-chan
+<ne>くん={0}-kun
+<ne>君={0}-kun
+<ne>殿={0}-dono
+<ne>氏={0}-shi
+<ne>先生={0} sensei
+<ne>先輩={0} senpai
+<ne>後輩={0} kouhai
+<ne>会長={0} hội trưởng
+<ne>副会長={0} phó hội trưởng
+<ne>団長={0} đoàn trưởng
+<ne>副団長={0} phó đoàn trưởng
+<ne>隊長={0} đội trưởng
+<ne>副隊長={0} phó đội trưởng
+<ne>部長={0} trưởng bộ phận
+<ne>社長={0} giám đốc
+<ne>店長={0} cửa hàng trưởng
+<ne>校長={0} hiệu trưởng
+<ne>学園長={0} viện trưởng học viện
+<ne>理事長={0} chủ tịch hội đồng
+<ne>ギルド長={0} hội trưởng công hội
+<ne>マスター={0} master
+<ne>老師={0} lão sư
+<ne>師匠={0} sư phụ
+<ne>魔導師={0} ma đạo sư
+<ne>大魔導師={0} đại ma đạo sư
+<ne>魔法使い={0} ma pháp sư
+<ne>賢者={0} hiền giả
+<ne>大賢者={0} đại hiền giả
+<ne>勇者={0} dũng giả
+<ne>聖女={0} thánh nữ
+<ne>聖騎士={0} thánh kỵ sĩ
+<ne>騎士={0} kỵ sĩ
+<ne>騎士団長={0} đoàn trưởng kỵ sĩ
+<ne>剣聖={0} kiếm thánh
+<ne>剣豪={0} kiếm hào
+<ne>剣士={0} kiếm sĩ
+<ne>冒険者={0} mạo hiểm giả
+<ne>錬金術師={0} thuật giả kim
+<ne>召喚士={0} triệu hồi sư
+<ne>陰陽師={0} âm dương sư
+<ne>巫女={0} vu nữ
+<ne>神官={0} thần quan
+<ne>司祭={0} tư tế
+<ne>大司教={0} đại giám mục
+<ne>教皇={0} giáo hoàng
+<ne>国王={0} quốc vương
+<ne>王女={0} công chúa
+<ne>王子={0} hoàng tử
+<ne>王妃={0} vương hậu
+<ne>皇帝={0} hoàng đế
+<ne>皇女={0} hoàng nữ
+<ne>皇子={0} hoàng tử
+<ne>皇后={0} hoàng hậu
+<ne>陛下={0} bệ hạ
+<ne>殿下={0} điện hạ
+<ne>閣下={0} các hạ
+<ne>公爵={0} công tước
+<ne>侯爵={0} hầu tước
+<ne>伯爵={0} bá tước
+<ne>子爵={0} tử tước
+<ne>男爵={0} nam tước
+<ne>領主={0} lãnh chúa
+<ne>代官={0} đại quan
+<ne>将軍={0} tướng quân
+<ne>提督={0} đề đốc
+<ne>司令官={0} tư lệnh
+<ne>魔王={0} ma vương
+<ne>魔神={0} ma thần
+<ne>邪神={0} tà thần
+<ne>女神={0} nữ thần
+<ne>竜王={0} long vương
+<ne>妖精王={0} tinh linh vương
+<ne>精霊王={0} tinh linh vương
+
+# ==========================================
+# 2. ĐỊA DANH (<location>)
+# ==========================================
+<location>市=thành phố {0}
+<location>町=thị trấn {0}
+<location>村=thôn {0}
+<location>区=quận {0}
+<location>県=tỉnh {0}
+<location>都=đô {0}
+<location>城=thành {0}
+<location>王都=vương đô {0}
+<location>帝都=đế đô {0}
+<location>聖都=thánh đô {0}
+<location>領=lãnh địa {0}
+<location>公国=công quốc {0}
+<location>王国=vương quốc {0}
+<location>帝国=đế quốc {0}
+<location>皇国=hoàng quốc {0}
+<location>連邦=liên bang {0}
+<location>共和国=cộng hòa {0}
+<location>大陸=đại lục {0}
+<location>島=đảo {0}
+<location>諸島=quần đảo {0}
+<location>山=núi {0}
+<location>山脈=dãy núi {0}
+<location>峰=đỉnh {0}
+<location>谷=thung lũng {0}
+<location>渓谷=hẻm núi {0}
+<location>森=rừng {0}
+<location>樹海=biển rừng {0}
+<location>平原=đồng bằng {0}
+<location>草原=thảo nguyên {0}
+<location>砂漠=sa mạc {0}
+<location>海=biển {0}
+<location>湖=hồ {0}
+<location>川=sông {0}
+<location>洞窟=hang động {0}
+<location>遺跡=di tích {0}
+<location>神殿=thần điện {0}
+<location>聖域=thánh vực {0}
+<location>魔境=ma cảnh {0}
+<location>迷宮=mê cung {0}
+<location>ダンジョン=hầm ngục {0}
+<location>塔=tháp {0}
+<location>異世界=dị giới {0}
+
+# ==========================================
+# 3. KỸ NĂNG (<skill>)
+# ==========================================
+<skill>スキル=kỹ năng {0}
+<skill>魔法=ma pháp {0}
+<skill>魔術=ma thuật {0}
+<skill>大魔法=đại ma pháp {0}
+<skill>禁呪=cấm chú {0}
+<skill>呪文=chú văn {0}
+<skill>召喚術=triệu hồi thuật {0}
+<skill>結界=kết giới {0}
+<skill>術式=thuật thức {0}
+<skill>剣技=kiếm kỹ {0}
+<skill>剣術=kiếm thuật {0}
+<skill>体術=thể thuật {0}
+<skill>武技=võ kỹ {0}
+<skill>戦技=chiến kỹ {0}
+<skill>秘技=bí kỹ {0}
+<skill>奥義=áo nghĩa {0}
+<skill>秘奥義=bí áo nghĩa {0}
+<skill>必殺技=tất sát kỹ {0}
+<skill>固有スキル=kỹ năng cố hữu {0}
+<skill>加護=gia hộ {0}
+<skill>権能=quyền năng {0}
+<skill>領域=lĩnh vực {0}
+<skill>呼吸=hơi thở {0}
+<skill>の型=thức {0}
+
+# ==========================================
+# 4. VẬT PHẨM (<item>)
+# ==========================================
+<item>剣=kiếm {0}
+<item>聖剣=thánh kiếm {0}
+<item>魔剣=ma kiếm {0}
+<item>妖刀=yêu đao {0}
+<item>刀=đao {0}
+<item>槍=thương {0}
+<item>弓=cung {0}
+<item>杖=trượng {0}
+<item>魔杖=ma trượng {0}
+<item>盾=khiên {0}
+<item>鎧=giáp {0}
+<item>兜=mũ giáp {0}
+<item>指輪=nhẫn {0}
+<item>腕輪=vòng tay {0}
+<item>首飾り=dây chuyền {0}
+<item>護符=hộ phù {0}
+<item>ポーション=thuốc hồi phục {0}
+<item>霊薬=linh dược {0}
+<item>秘薬=bí dược {0}
+<item>薬=dược {0}
+<item>薬草=dược thảo {0}
+<item>魔導書=ma đạo thư {0}
+<item>グリモワール=ma đạo thư {0}
+<item>巻物=cuộn giấy {0}
+<item>スクロール=cuộn phép {0}
+<item>魔石=ma thạch {0}
+<item>魔晶石=ma tinh thạch {0}
+<item>聖遺物=thánh di vật {0}
+<item>アーティファクト=tạo vật cổ đại {0}
+<item>神器=thần khí {0}
+
+# ==========================================
+# 5. MÔN PHÁI / TỔ CHỨC (<sect>)
+# ==========================================
+<sect>ギルド=công hội {0}
+<sect>協会=hiệp hội {0}
+<sect>商会=thương hội {0}
+<sect>学園=học viện {0}
+<sect>学院=học viện {0}
+<sect>学校=trường {0}
+<sect>騎士団=kỵ sĩ đoàn {0}
+<sect>傭兵団=đoàn lính đánh thuê {0}
+<sect>盗賊団=băng đạo tặc {0}
+<sect>海賊団=băng hải tặc {0}
+<sect>旅団=lữ đoàn {0}
+<sect>軍団=quân đoàn {0}
+<sect>教団=giáo đoàn {0}
+<sect>教会=giáo hội {0}
+<sect>一族=gia tộc {0}
+<sect>家=gia tộc {0}
+<sect>流派=lưu phái {0}
+<sect>道場=võ đường {0}
+<sect>派閥=phái phiệt {0}
+<sect>組織=tổ chức {0}
+<sect>財閥=tài phiệt {0}
+<sect>機関=cơ quan {0}
+<sect>委員会=ủy ban {0}
+<sect>生徒会=hội học sinh {0}

@@ -1,0 +1,84 @@
+
+### Địa danh
+永安宫=Vĩnh An cung
+永昌侯=Vĩnh Xương hầu
+永昌侯府=Vĩnh Xương hầu phủ
+沧澜城=Thương Lan thành
+巨江城=Cự Giang Thành
+东京大学=đại học Tokyo
+大西洋=Đại Tây Dương
+曼陀山庄=Mạn Đà sơn trang
+珠穆朗玛=đỉnh núi Everest
+隆门镖局=Long Môn tiêu cục
+
+清虚观=Thanh Hư quan
+灵食阁=Linh Thực các
+灵蝶岛=Linh Điệp đảo
+灵宝观=Linh Bảo quan
+镇妖关=Trấn Yêu quan
+武魂殿=Võ Hồn điện
+桑林村=Tang Lâm thôn
+忘魂崖=Vong Hồn nhai
+承天府=Thừa Thiên phủ
+老君山=Lão Quân sơn
+
+三途川=sông Tam Đồ
+三途河=sông Tam Đồ
+不周山=Bất Chu sơn
+幽冥山=u minh sơn
+玉剑峰=Ngọc Kiếm Phong
+千绝峰=Thiên Tuyệt phong
+藏剑峰=Tàng Kiếm phong
+
+打石谷=Đả Thạch cốc
+蓝原谷=Lam Nguyên cốc
+
+狮驼岭=Sư Đà lĩnh
+西牛贺洲=Tây ngưu hạ châu
+他化自在天=tha hóa tự tại thiên
+
+土耳其=Thổ Nhĩ Kì
+澳大利亚=Australian
+马其顿=Macedonia
+阿艮廷=Argentina
+荷兰弟=Holland
+英格兰=England
+赫梯=Hittite
+咦大利=Italy
+意大利=Italy
+美利坚=America
+埃及=Egypt
+罗德=Rhodes
+波斯=Persia
+西甲=LaLiga
+希腊=Greece
+涉谷=Shibuya
+
+阿森娜=Arsenal
+慕尼黑=Munich
+迈阿密=Miami
+苏美尔=Sumer
+尼泊你=Nepal
+帕里斯=Paris
+新约克=NewYork
+纽约=New York
+曼彻斯特=Manchester
+彼得格勒=Petersburg
+秋叶原=Akihabara
+马尔代夫=Maldives
+阿塔兰忒=Atalanta
+西伯利亚=Siberia
+施劳德=Schroeder
+
+圣芭芭拉=Santa Barbara
+好莱坞=Hollywood
+福克斯=Fox
+苏格兰=Scotland
+喜马拉雅=Himalaya
+帕加丝岛=đảo Pagas
+皮埃尔山=núi Pierre
+克里特岛=đảo Crete
+阿尔卑斯峡谷=hẻm núi Alps
+阿尔卑斯山峡谷=hẻm núi Alps
+
+瓦尔哈拉=Valhalla

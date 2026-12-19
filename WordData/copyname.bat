@@ -1,0 +1,1 @@
+Get-Content -Path ".\Name - *.txt" -Encoding UTF8 | ForEach-Object { $_; "" } | Set-Content -Path ".\Names.txt" -Encoding UTF8
