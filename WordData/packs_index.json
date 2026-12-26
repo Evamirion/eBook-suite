@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 2,
-  "version": "3.1",
+  "schemaVersion": 3,
+  "version": "3.2",
   "description": "Bộ từ điển mô-đun chọn lọc (mặc định tắt toàn bộ, chỉ gợi ý WordData.zip) + kho gợi ý SQLite tổng hợp 2.647 bộ truyện/anime Nhật.",
   "defaultEnabledPolicy": "none",
   "packs": [
@@ -315,16 +315,74 @@
   ],
   "suggest_dbs": [
     {
+      "id": "global",
+      "label": "EU/US",
+      "name": "Tên EU/US & Quốc tế",
+      "description": "Tên nam/nữ và họ EU/US phổ biến (Wikidata).",
+      "file": "global_suggest_db.zip",
+      "db_name": "global_suggest.db",
+      "zip_url": "https://raw.githubusercontent.com/Evamirion/eBook-suite/refs/heads/main/WordData/global_suggest_db.zip",
+      "table": "suggest",
+      "entry_count": 3043,
+      "size_bytes": 75101,
+      "sha256": "9f652eb6754f0c7ff03effd82aeed7949dd118c7ac9d68f4ad80bccab2c32405",
+      "default_enabled": false
+    },
+    {
       "id": "jp_series_suggest",
+      "label": "JP",
       "name": "Kho gợi ý 2.647 bộ truyện/anime/game Nhật",
       "description": "Gộp toàn bộ 2.647 gói truyện/anime/game Nhật từ v3 thành 1 cơ sở dữ liệu SQLite chỉ đọc để tra gợi ý tên kèm tên bộ truyện.",
-      "file": "jp_series_suggest.db.zip",
+      "file": "jp_series_suggest_db.zip",
       "db_name": "jp_series_suggest.db",
+      "zip_url": "https://raw.githubusercontent.com/Evamirion/eBook-suite/refs/heads/main/WordData/jp_series_suggest_db.zip",
       "table": "suggest",
       "entry_count": 131035,
       "series_count": 2647,
-      "size_bytes": 4171176,
+      "size_bytes": 3650628,
       "sha256": "5720e416e2b2135b03b25d242d16d678eef0451cd506bd976559d41e87abb1c8",
+      "default_enabled": false
+    },
+    {
+      "id": "kr",
+      "label": "KR",
+      "name": "Tên Hàn Quốc",
+      "description": "Tên nhân vật và người nổi tiếng Hàn Quốc phổ biến (Wikidata).",
+      "file": "kr_suggest_db.zip",
+      "db_name": "kr_suggest.db",
+      "zip_url": "https://raw.githubusercontent.com/Evamirion/eBook-suite/refs/heads/main/WordData/kr_suggest_db.zip",
+      "table": "suggest",
+      "entry_count": 1289,
+      "size_bytes": 32365,
+      "sha256": "740473a49adfb4dc52e8c41ce04fa49781712a1251cbd99322a28006ce7a2120",
+      "default_enabled": false
+    },
+    {
+      "id": "places",
+      "label": "Địa danh",
+      "name": "Quốc gia & Địa danh chính",
+      "description": "Quốc gia, thủ đô, bang/tỉnh Mỹ–Trung–Hàn–Nhật và thành phố lớn (Wikidata).",
+      "file": "places_suggest_db.zip",
+      "db_name": "places_suggest.db",
+      "zip_url": "https://raw.githubusercontent.com/Evamirion/eBook-suite/refs/heads/main/WordData/places_suggest_db.zip",
+      "table": "suggest",
+      "entry_count": 4658,
+      "size_bytes": 120154,
+      "sha256": "f492cce2444753ea8de85aee309eb9af8f308111322659f9f922f418b3c489c3",
+      "default_enabled": false
+    },
+    {
+      "id": "companies",
+      "label": "Công ty",
+      "name": "Tập đoàn & Công ty lớn",
+      "description": "Tập đoàn và công ty lớn Mỹ, EU, Trung Quốc, Nhật, Hàn (Wikidata).",
+      "file": "companies_suggest_db.zip",
+      "db_name": "companies_suggest.db",
+      "zip_url": "https://raw.githubusercontent.com/Evamirion/eBook-suite/refs/heads/main/WordData/companies_suggest_db.zip",
+      "table": "suggest",
+      "entry_count": 1267,
+      "size_bytes": 40084,
+      "sha256": "c359ef744a52ef4710a9559fb645b31181663b6696c54e941e810a1790f17452",
       "default_enabled": false
     }
   ]
